@@ -127,7 +127,7 @@ class Game:
     def setup_menu(self):
         self.state = "MENU"
         self.buttons = [
-            Button("เริ่มเกม (เลือกด่าน)", WIDTH//2 - 200, 300, 400, 90, THEME_COLOR, self.go_to_level_select, font_size="lg"),
+            Button("เริ่มเกม", WIDTH//2 - 200, 300, 400, 90, THEME_COLOR, self.go_to_level_select, font_size="lg"),
             Button("ออกจากเกม", WIDTH//2 - 200, 420, 400, 90, (100, 100, 100), sys.exit, font_size="lg")
         ]
 
